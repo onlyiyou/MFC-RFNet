@@ -13,3 +13,7 @@ Run the following command from the project root to train MFCRFNet on SEVIR with 
 ```bash
 python run.py --valid
 ```
+
+## Pretrained Weights
+
+Download the pretrained MFCRFNet weights from [GitHub Releases](https://github.com/onlyiyou7-cloud/MFC-RFNet/releases).
